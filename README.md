@@ -1,4 +1,4 @@
-Copyright (c) 2026 mnheia
+Copyright (c) 2026 Mnheia
 
 # windows-admin-tools
 

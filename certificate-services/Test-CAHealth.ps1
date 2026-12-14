@@ -4,7 +4,7 @@
 
 .NOTES
     Author: mnheia
-    Copyright: (c) 2026 mnheia
+    Copyright (c) 2026 Mnheia
     Repository: https://github.com/mnheia/windows-admin-tools
     License: GPL-3.0 (see LICENSE)
 #>
